@@ -1,0 +1,965 @@
+[
+  {
+    "id": "amaranths-twinguard",
+    "name": "Protector Doble de Amaranto",
+    "price": 3200,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank",
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "heavy_cc"
+    ],
+    "statsSummary": "Vida, armadura y resistencia mágica",
+    "description": "Otorga tenacidad y aumenta ambas resistencias al acumular cinco segundos en combate contra campeones.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-amaranths-twinguard-icon.png"
+  },
+  {
+    "id": "archangels-staff",
+    "name": "Bastón del Arcángel",
+    "price": 3000,
+    "category": "magic",
+    "recommendedFor": [
+      "AP"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad, maná y aceleración",
+    "description": "Acumula maná y mejora a Abrazo del Serafín.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-archangels-staff-icon.png"
+  },
+  {
+    "id": "ardent-censer",
+    "name": "Incensario Ardiente",
+    "price": 2400,
+    "category": "support",
+    "recommendedFor": [
+      "AP",
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad y potencia de curación y escudos",
+    "description": "Curar o escudar a otro campeón aliado potencia sus ataques básicos y los tuyos.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-ardent-censer-icon.png"
+  },
+  {
+    "id": "armored-advance",
+    "name": "Avance Blindado",
+    "price": 2200,
+    "category": "boots",
+    "recommendedFor": [
+      "Tank",
+      "AD",
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "attack_speed",
+      "burst_ad"
+    ],
+    "statsSummary": "Vida, armadura y velocidad de movimiento",
+    "description": "Reduce el daño de ataques básicos y otorga un escudo contra daño físico.",
+    "isBoots": true,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-armored-advance-icon.png"
+  },
+  {
+    "id": "banshees-veil",
+    "name": "Velo del Hada de la Muerte",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-banshees-veil-icon.png",
+    "price": 3000,
+    "category": "magic",
+    "statsSummary": "Poder de habilidad y resistencia mágica",
+    "countersTags": [
+      "heavy_cc",
+      "burst_ap"
+    ],
+    "description": "Su escudo de hechizos puede bloquear la habilidad que inicia un combo enemigo.",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "berserkers-greaves",
+    "name": "Grebas de Berserker",
+    "price": 1200,
+    "category": "boots",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [],
+    "statsSummary": "Velocidad de ataque y movimiento",
+    "description": "Aumentan la frecuencia de los ataques básicos.",
+    "isBoots": true,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-berserkers-greaves-icon.png"
+  },
+  {
+    "id": "black-cleaver",
+    "name": "Cuchilla Negra",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-black-cleaver-icon.png",
+    "price": 3000,
+    "category": "physical",
+    "statsSummary": "Daño de ataque, vida y aceleración de habilidad",
+    "countersTags": [
+      "armor_stacking"
+    ],
+    "description": "El daño físico contra campeones acumula reducción de armadura en el objetivo.",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": true
+  },
+  {
+    "id": "blade-of-the-ruined-king",
+    "name": "Espada del Rey Arruinado",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-blade-of-the-ruined-king-icon.png",
+    "price": 3100,
+    "category": "physical",
+    "statsSummary": "Daño de ataque, velocidad de ataque y robo de vida",
+    "countersTags": [
+      "hp_stacking"
+    ],
+    "description": "Los ataques básicos infligen daño adicional según la vida actual del objetivo.",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": true
+  },
+  {
+    "id": "bloodthirster",
+    "name": "Sanguinaria",
+    "price": 3200,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "poke"
+    ],
+    "statsSummary": "Daño de ataque y robo de vida",
+    "description": "El robo de vida ayuda a recuperarse entre intercambios.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-bloodthirster-icon.png"
+  },
+  {
+    "id": "boots-of-mana",
+    "name": "Botas de Maná",
+    "price": 1200,
+    "category": "boots",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad, regeneración de maná y velocidad de movimiento",
+    "description": "Ayudan a sostener el uso de habilidades durante la fase de líneas.",
+    "isBoots": true,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-boots-of-mana-icon.png"
+  },
+  {
+    "id": "chainlaced-crushers",
+    "name": "Botas Reforzadas de Malla",
+    "price": 2200,
+    "category": "boots",
+    "recommendedFor": [
+      "Tank",
+      "AD",
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "burst_ap",
+      "heavy_cc"
+    ],
+    "statsSummary": "Vida, resistencia mágica y tenacidad",
+    "description": "Otorgan un escudo antimagia y reducen la duración del control mitigable.",
+    "isBoots": true,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-chainlaced-crushers-icon.png"
+  },
+  {
+    "id": "chempunk-chainsword",
+    "name": "Espada Sierra Quimiopunk",
+    "price": 2800,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "healing"
+    ],
+    "statsSummary": "Daño de ataque, vida y aceleración",
+    "description": "Aplica Heridas Graves con daño físico.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-chempunk-chainsword-icon.png"
+  },
+  {
+    "id": "force-of-nature",
+    "name": "Fuerza de la Naturaleza",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-force-of-nature-icon.png",
+    "price": 2800,
+    "category": "defense",
+    "statsSummary": "Vida, resistencia mágica y velocidad de movimiento",
+    "countersTags": [
+      "poke"
+    ],
+    "description": "Acumula protección al recibir daño mágico repetido.",
+    "recommendedFor": [
+      "Tank",
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "frozen-heart",
+    "name": "Corazón de Hielo",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-frozen-heart-icon.png",
+    "price": 2550,
+    "category": "defense",
+    "statsSummary": "Armadura, maná y aceleración de habilidad",
+    "countersTags": [
+      "attack_speed"
+    ],
+    "description": "Reduce la velocidad de ataque de los campeones enemigos cercanos.",
+    "recommendedFor": [
+      "Tank"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "guardian-angel",
+    "name": "Ángel Guardián",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-guardian-angel-icon.png",
+    "price": 3200,
+    "category": "physical",
+    "statsSummary": "Daño de ataque y armadura",
+    "countersTags": [
+      "burst_ad",
+      "burst_ap"
+    ],
+    "description": "Te revive después de recibir daño letal mientras la pasiva está disponible.",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "guinsoos-rageblade",
+    "name": "Hoja de Furia de Guinsoo",
+    "price": 3000,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Velocidad de ataque, daño de ataque y poder de habilidad",
+    "description": "Potencia las configuraciones que aplican efectos de impacto repetidamente.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-guinsoos-rageblade-icon.png"
+  },
+  {
+    "id": "harmonic-echo",
+    "name": "Eco Armónico",
+    "price": 2500,
+    "category": "support",
+    "recommendedFor": [
+      "AP",
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [
+      "poke"
+    ],
+    "statsSummary": "Poder de habilidad, vida, regeneración de maná y aceleración",
+    "description": "Al curar o escudar a un aliado, comparte parte del mismo efecto con otro aliado cercano o amplifica el efecto original si no hay otro cerca.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-harmonic-echo-icon.png"
+  },
+  {
+    "id": "heartsteel",
+    "name": "Corazón de Acero",
+    "price": 2800,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Vida y regeneración",
+    "description": "Acumula vida máxima con ataques cargados contra campeones.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-heartsteel-icon.png"
+  },
+  {
+    "id": "iceborn-gauntlet",
+    "name": "Guantelete de Hielo",
+    "price": 3000,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [
+      "burst_ad"
+    ],
+    "statsSummary": "Vida, armadura, maná y aceleración",
+    "description": "La armadura amortigua el daño físico y el ataque potenciado tras lanzar una habilidad crea una zona de ralentización.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-iceborn-gauntlet-icon.png"
+  },
+  {
+    "id": "immortal-shieldbow",
+    "name": "Arcoescudo Inmortal",
+    "price": 3000,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [
+      "burst_ad",
+      "burst_ap"
+    ],
+    "statsSummary": "Daño de ataque y probabilidad de crítico",
+    "description": "Aporta un escudo de emergencia a campeones de crítico.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-immortal-shieldbow-icon.png"
+  },
+  {
+    "id": "imperial-mandate",
+    "name": "Mandato Imperial",
+    "price": 2600,
+    "category": "magic",
+    "recommendedFor": [
+      "AP",
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad, aceleración y regeneración de maná",
+    "description": "Aplicar control de masas marca al objetivo y aumenta el daño que recibe mientras dure la marca.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-imperial-mandate-icon.png"
+  },
+  {
+    "id": "infinity-edge",
+    "name": "Filo Infinito",
+    "price": 3400,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Daño de ataque y crítico",
+    "description": "Aumenta el daño de los golpes críticos.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-infinity-edge-icon.png"
+  },
+  {
+    "id": "ionian-boots-of-lucidity",
+    "name": "Botas Jonias de Lucidez",
+    "price": 1000,
+    "category": "boots",
+    "recommendedFor": [
+      "AD",
+      "AP",
+      "Hybrid",
+      "Tank"
+    ],
+    "isCore": false,
+    "countersTags": [],
+    "statsSummary": "Aceleración y velocidad de movimiento",
+    "description": "Permiten usar habilidades con más frecuencia.",
+    "isBoots": true,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-ionian-boots-of-lucidity-icon.png"
+  },
+  {
+    "id": "kaenic-rookern",
+    "name": "Cota Kaénica",
+    "price": 2800,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank",
+      "AD",
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "burst_ap",
+      "poke"
+    ],
+    "statsSummary": "Vida, regeneración y resistencia mágica",
+    "description": "Obtiene un escudo antimagia tras pasar 12 segundos sin recibir daño mágico.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-kaenic-rookern-icon.png"
+  },
+  {
+    "id": "knights-vow",
+    "name": "Juramento del Caballero",
+    "price": 2450,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Vida, armadura y aceleración",
+    "description": "Protege a un aliado vinculado absorbiendo parte del daño que recibe.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-knights-vow-icon.png"
+  },
+  {
+    "id": "liandrys-torment",
+    "name": "Tormento de Liandry",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-liandrys-torment-icon.png",
+    "price": 3000,
+    "category": "magic",
+    "statsSummary": "Poder de habilidad y vida",
+    "countersTags": [
+      "hp_stacking"
+    ],
+    "description": "Las habilidades queman al objetivo según su vida máxima.",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": true
+  },
+  {
+    "id": "lich-bane",
+    "name": "Perdición del Liche",
+    "price": 2800,
+    "category": "magic",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad y aceleración",
+    "description": "Potencia el ataque básico posterior a una habilidad.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-lich-bane-icon.png"
+  },
+  {
+    "id": "locket-of-the-iron-solari",
+    "name": "Medallón de los Solari de Hierro",
+    "price": 2500,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank",
+      "AP"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "burst_ad",
+      "burst_ap"
+    ],
+    "statsSummary": "Vida, aceleración y resistencias",
+    "description": "Activa un escudo para ti y los aliados cercanos que absorbe el daño de un combo.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-locket-of-the-iron-solari-icon.png"
+  },
+  {
+    "id": "ludens-echo",
+    "name": "Eco de Luden",
+    "price": 2800,
+    "category": "magic",
+    "recommendedFor": [
+      "AP"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad, maná y aceleración",
+    "description": "Potencia el daño inicial de las habilidades y facilita limpiar oleadas.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-ludens-echo-icon.png"
+  },
+  {
+    "id": "manamune",
+    "name": "Manamune",
+    "price": 2900,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Daño de ataque, maná y aceleración",
+    "description": "Acumula maná y mejora a Muramana para potenciar el daño.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-manamune-icon.png"
+  },
+  {
+    "id": "maw-of-malmortius",
+    "name": "Fauces de Malmortius",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-maw-of-malmortius-icon.png",
+    "price": 3000,
+    "category": "physical",
+    "statsSummary": "Daño de ataque, resistencia mágica y aceleración de habilidad",
+    "countersTags": [
+      "burst_ap"
+    ],
+    "description": "Otorga un escudo contra daño mágico cuando el daño mágico te deja por debajo del 35 % de vida.",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "mercurys-treads",
+    "name": "Botas de Mercurio",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-mercurys-treads-icon.png",
+    "price": 1200,
+    "category": "boots",
+    "statsSummary": "Vida, resistencia mágica, velocidad de movimiento y tenacidad",
+    "countersTags": [
+      "burst_ap",
+      "heavy_cc"
+    ],
+    "description": "Mitigan el daño mágico y acortan la duración de los efectos de control afectados por la tenacidad.",
+    "recommendedFor": [
+      "AD",
+      "AP",
+      "Hybrid",
+      "Tank"
+    ],
+    "isBoots": true,
+    "isCore": false
+  },
+  {
+    "id": "mikaels-blessing",
+    "name": "Bendición de Mikael",
+    "price": 2500,
+    "category": "support",
+    "recommendedFor": [
+      "AP",
+      "Tank"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "heavy_cc"
+    ],
+    "statsSummary": "Vida, aceleración, regeneración de maná y potencia de curación y escudos",
+    "description": "Cura al objetivo y disipa efectos como aturdimientos y raíces. Los derribos y la supresión quedan fuera de la purificación.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-mikaels-blessing-icon.png"
+  },
+  {
+    "id": "morellonomicon",
+    "name": "Morellonomicon",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-morellonomicon-icon.png",
+    "price": 2550,
+    "category": "magic",
+    "statsSummary": "Poder de habilidad, vida y aceleración de habilidad",
+    "countersTags": [
+      "healing"
+    ],
+    "description": "Aplica Heridas Graves al infligir daño mágico a campeones.",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "mortal-reminder",
+    "name": "Recordatorio Mortal",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-mortal-reminder-icon.png",
+    "price": 3000,
+    "category": "physical",
+    "statsSummary": "Daño de ataque, crítico y penetración de armadura",
+    "countersTags": [
+      "healing",
+      "armor_stacking"
+    ],
+    "description": "Aplica Heridas Graves con daño físico y ayuda a atravesar la armadura.",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "nashors-tooth",
+    "name": "Diente de Nashor",
+    "price": 2900,
+    "category": "physical",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Velocidad de ataque, poder de habilidad y aceleración",
+    "description": "Potencia los ataques básicos con daño mágico adicional.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-nashors-tooth-icon.png"
+  },
+  {
+    "id": "oceanids-trident",
+    "name": "Tridente Oceánico",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-oceanids-trident-icon.png",
+    "price": 2600,
+    "category": "magic",
+    "statsSummary": "Poder de habilidad, vida y aceleración de habilidad",
+    "countersTags": [
+      "shields"
+    ],
+    "description": "Las habilidades de daño debilitan los escudos enemigos.",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "plated-steelcaps",
+    "name": "Botas Blindadas",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-plated-steelcaps-icon.png",
+    "price": 1200,
+    "category": "boots",
+    "statsSummary": "Vida, armadura y velocidad de movimiento",
+    "countersTags": [
+      "attack_speed"
+    ],
+    "description": "Reducen el daño recibido de los ataques básicos de campeones.",
+    "recommendedFor": [
+      "AD",
+      "AP",
+      "Hybrid",
+      "Tank"
+    ],
+    "isBoots": true,
+    "isCore": false
+  },
+  {
+    "id": "rabadons-deathcap",
+    "name": "Sombrero Mortífero de Rabadon",
+    "price": 3400,
+    "category": "magic",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad",
+    "description": "Multiplica el poder de habilidad para escalar el daño mágico.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-rabadons-deathcap-icon.png"
+  },
+  {
+    "id": "randuins-omen",
+    "name": "Presagio de Randuin",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-randuins-omen-icon.png",
+    "price": 2800,
+    "category": "defense",
+    "statsSummary": "Vida y armadura",
+    "countersTags": [
+      "crit"
+    ],
+    "description": "Reduce el daño recibido de los golpes críticos.",
+    "recommendedFor": [
+      "Tank",
+      "AD",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "redemption",
+    "name": "Redención",
+    "price": 2450,
+    "category": "magic",
+    "recommendedFor": [
+      "AP",
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [
+      "poke",
+      "hp_stacking"
+    ],
+    "statsSummary": "Poder de habilidad, aceleración, regeneración de maná y potencia de curación y escudos",
+    "description": "Tras un breve retraso, el área cura a aliados e inflige daño verdadero en función de la vida máxima de los campeones enemigos.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-redeeming-icon.png"
+  },
+  {
+    "id": "riftmaker",
+    "name": "Creador de Grietas",
+    "price": 3100,
+    "category": "magic",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad, vida y aceleración",
+    "description": "Favorece el daño y la recuperación durante peleas prolongadas.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-riftmaker-icon.png"
+  },
+  {
+    "id": "runaans-hurricane",
+    "name": "Huracán de Runaan",
+    "price": 2650,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Velocidad de ataque y crítico",
+    "description": "Dispara proyectiles adicionales contra objetivos cercanos en ataques a distancia.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-runaans-hurricane-icon.png"
+  },
+  {
+    "id": "rylais-crystal-scepter",
+    "name": "Cetro de Cristal de Rylai",
+    "price": 2700,
+    "category": "magic",
+    "recommendedFor": [
+      "AP"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Poder de habilidad y vida",
+    "description": "Las habilidades y los ataques potenciados ralentizan a los enemigos.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-rylais-crystal-scepter-icon.png"
+  },
+  {
+    "id": "serpents-fang",
+    "name": "Colmillo de Serpiente",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-serpents-fang-icon.png",
+    "price": 2800,
+    "category": "physical",
+    "statsSummary": "Daño de ataque y penetración de armadura",
+    "countersTags": [
+      "shields"
+    ],
+    "description": "Reduce la eficacia de los escudos enemigos al infligir daño.",
+    "recommendedFor": [
+      "AD"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "seryldas-grudge",
+    "name": "Rencor de Serylda",
+    "price": 3100,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "armor_stacking"
+    ],
+    "statsSummary": "Daño de ataque, penetración de armadura y aceleración",
+    "description": "Atraviesa armadura y ralentiza a enemigos por debajo del 60 % de vida al golpearlos con habilidades o ataques potenciados.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-seryldas-grudge-icon.png"
+  },
+  {
+    "id": "steraks-gage",
+    "name": "Calibrador de Sterak",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-steraks-gage-icon.png",
+    "price": 3200,
+    "category": "physical",
+    "statsSummary": "Vida, daño de ataque adicional y tenacidad",
+    "countersTags": [
+      "burst_ad",
+      "burst_ap",
+      "heavy_cc"
+    ],
+    "description": "Otorga un escudo de emergencia al caer por debajo del 35 % de vida y aumenta temporalmente la tenacidad.",
+    "recommendedFor": [
+      "AD",
+      "Tank",
+      "Hybrid"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "sunfire-aegis",
+    "name": "Égida de Fuego Solar",
+    "price": 2900,
+    "category": "defense",
+    "recommendedFor": [
+      "Tank"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Vida, armadura y aceleración",
+    "description": "Quema a los enemigos cercanos durante combates prolongados.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-sunfire-aegis-icon.png"
+  },
+  {
+    "id": "the-collector",
+    "name": "El Coleccionista",
+    "price": 3000,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Daño de ataque, crítico y penetración plana",
+    "description": "Ejecuta a objetivos con muy poca vida tras infligirles daño.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-the-collector-icon.png"
+  },
+  {
+    "id": "thornmail",
+    "name": "Malla de Espinas",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-thornmail-icon.png",
+    "price": 2850,
+    "category": "defense",
+    "statsSummary": "Vida y armadura",
+    "countersTags": [
+      "healing",
+      "attack_speed"
+    ],
+    "description": "Devuelve daño al recibir ataques básicos. Aplica Heridas Graves al recibir ataques de campeones o al infligirles daño.",
+    "recommendedFor": [
+      "Tank"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "trinity-force",
+    "name": "Fuerza de la Trinidad",
+    "price": 3333,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Daño de ataque, velocidad de ataque, vida y aceleración",
+    "description": "Potencia el siguiente ataque básico después de usar una habilidad.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-trinity-force-icon.png"
+  },
+  {
+    "id": "warmogs-armor",
+    "name": "Armadura de Warmog",
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-warmogs-armor-icon.png",
+    "price": 2850,
+    "category": "defense",
+    "statsSummary": "Vida, aceleración y regeneración de vida",
+    "countersTags": [
+      "poke"
+    ],
+    "description": "Con al menos 1.250 de vida adicional, permite regenerar vida tras cinco segundos sin recibir daño.",
+    "recommendedFor": [
+      "Tank"
+    ],
+    "isBoots": false,
+    "isCore": false
+  },
+  {
+    "id": "youmuus-ghostblade",
+    "name": "Filo Fantasmal de Youmuu",
+    "price": 2900,
+    "category": "physical",
+    "recommendedFor": [
+      "AD"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Daño de ataque, penetración plana y aceleración",
+    "description": "Favorece las rotaciones y la presión inicial de los asesinos físicos.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-youmuus-ghostblade-icon.png"
+  },
+  {
+    "id": "yun-tal-wildarrows",
+    "name": "Flechas Salvajes de Yun Tal",
+    "price": 3000,
+    "category": "physical",
+    "recommendedFor": [
+      "AD",
+      "Hybrid"
+    ],
+    "isCore": true,
+    "countersTags": [],
+    "statsSummary": "Daño de ataque y velocidad de ataque",
+    "description": "Los ataques básicos acumulan probabilidad de crítico y atacar a un campeón activa una ráfaga de velocidad de ataque.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-yun-tal-wildarrows-icon.png"
+  },
+  {
+    "id": "zhonyas-hourglass",
+    "name": "Reloj de Arena de Zhonya",
+    "price": 3300,
+    "category": "magic",
+    "recommendedFor": [
+      "AP",
+      "Hybrid"
+    ],
+    "isCore": false,
+    "countersTags": [
+      "burst_ad",
+      "burst_ap"
+    ],
+    "statsSummary": "Poder de habilidad y armadura",
+    "description": "La estasis permite esquivar el daño decisivo de un combo.",
+    "isBoots": false,
+    "iconUrl": "https://www.wildriftmeta.com/assets/item/icon/item-zhonyas-hourglass-icon.png"
+  }
+]

@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rift Tactics
 
-## Getting Started
+Asistente comunitario de Wild Rift para consultar counters por carril, preparar un draft 5v5 y adaptar builds en 1v1 y 5v5.
 
-First, run the development server:
+## Desarrollo local
+
+Usa Node.js 26 y ejecuta los comandos desde la carpeta que contiene `package.json`.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [localhost:3000](http://localhost:3000). Antes de publicar, comprueba el linter y la compilación de producción.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Puedes abrir la compilación localmente con `npm run start`.
 
-## Learn More
+## Actualizar campeones, estadísticas e ítems
 
-To learn more about Next.js, take a look at the following resources:
+Ejecuta en este orden los scripts de sincronización y enriquecimiento.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx tsx scripts/sync-champions.ts
+npx tsx scripts/enrich-data.ts
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+El primer script actualiza [champions.json](src/data/champions.json) con muestras de Tencent y conserva las anteriores si falla la consulta. El segundo completa etiquetas y counters por carril y valida el catálogo de ítems. Revisa el diff de los JSON y confirma la fecha en el pie de página antes de publicar.
 
-## Deploy on Vercel
+- Edita [scripts/item-catalog.ts](scripts/item-catalog.ts) para actualizar los ítems generados, sus roles y los indicadores de core del catálogo original.
+- Edita [src/data/items.json](src/data/items.json) para los datos base de los ítems originales que conserva el generador. Ejecuta `enrich-data.ts` después de cualquiera de los cambios.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Publicar en GitHub y Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Sube el proyecto a un repositorio de GitHub con `package-lock.json`, los scripts y los JSON de `src/data/` en el commit. Puedes usar `git push -u origin HEAD` tras configurar el remoto `origin`.
+2. Importa ese repositorio en Vercel. Elige el preset **Next.js** y como **Root Directory** la carpeta que contiene `package.json`. Usa el comando de compilación predeterminado, `npm run build`. La versión de Node se toma de `package.json`. El proyecto funciona sin variables de entorno.
+3. Para una actualización, ejecuta los scripts necesarios, revisa los cambios y pasa `npm run lint` y `npm run build`. Sube a GitHub tanto los cambios de origen como los JSON regenerados. Vercel crea una vista previa para otras ramas y publica en producción cuando los cambios llegan a la rama configurada para producción.
+
+Vercel compila con los JSON versionados. La sincronización se ejecuta antes del commit, de modo que el despliegue usa el corte que revisaste. [Integración de Vercel con GitHub](https://vercel.com/docs/git)
